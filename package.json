@@ -1,0 +1,22 @@
+{
+  "name": "lead-scout-pipeline",
+  "version": "0.1.0",
+  "description": "Finds local businesses worth a call: search, dedupe, read the site, score with evidence, under a hard budget. Plus a linter for the data it wrote.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "lead-scout": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
