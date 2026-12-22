@@ -1,0 +1,18 @@
+{
+  "dataDir": "../data",
+  "areas": [
+    { "town": "Eastmoor Quay", "country": "GB" },
+    { "town": "Port Zelvim", "country": "US" }
+  ],
+  "sectors": [
+    { "name": "Dental", "query": "dental clinic", "kind": "service" },
+    { "name": "Homeware", "query": "homeware shop", "kind": "shop" },
+    { "name": "Guesthouse", "query": "guesthouse", "kind": "hospitality" }
+  ],
+  "dialCodes": { "GB": "44", "US": "1" },
+  "searchesPerRun": 3,
+  "checkPerRun": 12,
+  "budget": { "capUsd": 1, "searchUsd": 0.05 },
+  "bookingHosts": ["bookings.example"],
+  "doNotContact": { "phones": [], "hosts": [], "ids": [] }
+}
